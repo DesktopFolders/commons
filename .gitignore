@@ -28,3 +28,6 @@ venv
 !.env.example
 __pycache__/
 *.pyc
+
+# Claude Code's local settings, launch configs and lock files
+.claude/
